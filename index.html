@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <title>Ogats!</title>
+  </head>
+  <body>
+    <canvas id="sky"></canvas><canvas id="world"></canvas>
+    <header>
+      <button id="help" aria-label="How to play">
+        <i>?</i> <span>How to play</span>
+      </button>
+      <div>
+        <button id="career" aria-label="My fox and unlocks">★ Lv 1</button
+        ><button id="sound" aria-label="Toggle sound"></button
+        ><button id="full" aria-label="Fullscreen"></button>
+      </div>
+    </header>
+    <main id="menu">
+      <h1>Oga<strong>ts!</strong></h1>
+      <p class="sub">Six little planets. One big chase.</p>
+      <section>
+        <label
+          ><span id="avatar"></span
+          ><input
+            maxlength="14"
+            aria-label="Your name"
+            id="nickname"
+            placeholder="Your name"
+            autocomplete="off" /><b id="edit"></b
+        ></label>
+        <button class="green" id="play">Play Now</button
+        ><small class="matchnote">Public P2P · players &amp; AI</small>
+        <div class="row">
+          <button id="host">Host</button><button id="join">Join</button>
+        </div>
+        <button id="solo">Practice offline</button>
+      </section>
+    </main>
+    <aside id="hud" hidden>
+      <div id="tools">
+        <button id="view" aria-label="Switch camera">Close view</button
+        ><button id="stats" aria-label="Network diagnostics">Stats</button
+        ><button id="motion" aria-label="Reduced motion">Motion</button>
+      </div>
+      <button id="chat" hidden>Chat</button
+      ><button id="party" aria-label="Match roster"></button>
+      <div id="intro" hidden>
+        <h2 id="assignment"></h2>
+        <p id="countdown"></p>
+        <p id="advice"></p>
+        <small id="lineup"></small>
+      </div>
+      <output id="meter" hidden></output>
+      <div id="faces"></div>
+      <div id="feat" hidden></div>
+      <div id="wheel" hidden></div>
+      <div id="lock"></div>
+      <div id="clock"></div>
+      <div id="tip"></div>
+      <button id="center" hidden aria-label="Recenter on your disguise">
+        ◎ Recenter
+      </button>
+      <div id="aim">+</div>
+      <div id="info"></div>
+      <div id="pad"><div></div></div>
+      <div id="actions"></div>
+    </aside>
+    <dialog>
+      <button id="close" aria-label="Close">×</button>
+      <article></article>
+    </dialog>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
