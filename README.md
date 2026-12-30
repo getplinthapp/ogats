@@ -1,5 +1,9 @@
 # Ogats!
 
+[Play Ogats!](https://getplinthapp.github.io/ogats/) and choose **Install**. On iPhone or iPad, open the site in Safari, tap Share, then Add to Home Screen. Once the initial download finishes, Practice works offline with all six planets and music. Online rooms still require connectivity. Close all game tabs and standalone windows between versions to let an updated service worker activate.
+
+To check installation and offline launch after building, run `node pwa.test.mjs` with Playwright Chromium installed. Pass the full Pages URL as the first argument to check the hosted version.
+
 Run with Node 22.12+ and npm. Use `npm ci` then `npm run dev -- --host 0.0.0.0`. Open the localhost URL on the computer or the Network URL on a phone on the same Wi-Fi. The dev server introduces peers through its existing Vite socket. Game data travels over WebRTC. Copied localhost invites use the LAN address. Allow local network access when prompted.
 
 **Play Now** starts a public six-seat match with AI filling open slots. During the opening countdown a solo host can join an older advertised match after a seat is confirmed. A game already in progress can accept newcomers into live AI seats. There is no central queue, regional filtering or skill ranking. The dev server pairs clients connected to that server. The Pages build uses public peer discovery. Use a nickname you are comfortable sharing with strangers.

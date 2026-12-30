@@ -1,3 +1,4 @@
+import { setupInstall } from './install.js'
 import { capture, replay, resetReplay } from './highlights.js'
 import {
   winner,
@@ -120,6 +121,7 @@ function modal(html, locked = false) {
   $('#close').style.display = locked ? 'none' : 'flex'
   if (!dialog.open) dialog.showModal()
 }
+setupInstall(modal)
 $('#close').onclick = () => dialog.close()
 const id = Array.from(crypto.getRandomValues(new Uint32Array(2))).join('-')
 let publicPlay = false,
